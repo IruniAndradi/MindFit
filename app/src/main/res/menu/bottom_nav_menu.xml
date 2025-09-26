@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/nav_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_mood"
+        android:icon="@drawable/nav_mood"
+        android:title="Mood" />
+    <item
+        android:id="@+id/nav_pray"
+        android:icon="@drawable/nav_pray"
+        android:title="Pray" />
+    <item
+        android:id="@+id/nav_breathe"
+        android:icon="@drawable/nav_breathe"
+        android:title="Breathe" />
+    <item
+        android:id="@+id/nav_read"
+        android:icon="@drawable/nav_read"
+        android:title="Read" />
+</menu>
